@@ -1,0 +1,63 @@
+# General purpose ignores for Operating Systems and IDEs
+#----------------------------------------------------------------
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains (PyCharm, WebStorm, etc.)
+.idea/
+
+
+# Python / Backend specific ignores
+#----------------------------------------------------------------
+
+# Virtual Environment folder
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+
+# JavaScript / Frontend specific ignores
+#----------------------------------------------------------------
+
+# Node dependencies
+node_modules/
+
+# Build output folder
+dist/
+.next/
+build/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
